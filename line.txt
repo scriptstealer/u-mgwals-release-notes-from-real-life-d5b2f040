@@ -1,0 +1,1 @@
+v9.2 — Removed the snooze button's 'just five more minutes' mode after it caused 47 late arrivals in a row. It will be missed. It will not be missed.
